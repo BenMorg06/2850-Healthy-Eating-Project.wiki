@@ -6,3 +6,8 @@ Here you can find the documentation for our project, including:
 - Job/User Stories
 - Design & Planning Documents
 - Database & Class Diagrams
+
+## Github Usage
+
+Main - always stable, only sprints merged with it
+Implementation Branch - always stable, merge smaller feature branches with it
