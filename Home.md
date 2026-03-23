@@ -14,6 +14,7 @@ Implementation Branch - always stable, merge smaller feature branches with it
 
 ## Starting with the web app
 
+```shell
 pip install 'requirements.txt'
 flask --app flaskr shell
 >>> from flaskr import db
@@ -30,3 +31,4 @@ flask --app flaskr shell
     )
 >>> db.session.add(new_subscriber)
 >>> db.session.commit()
+```
