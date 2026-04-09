@@ -24,7 +24,7 @@ o	Aim for extra so plan
 -	Scope Document – Share live doc with team, add everyone’s thoughts and ideas
 -	Questions for Product Owner – What to aim for, what tools can we use, recommended tools, meeting afterwards
 -	Implementation Plan – Python vs Kotlin, tools to use, who is good at what, do this after scope
-Decisions Made
+## Decisions Made
 -	Scope document will be shared with team
 o	People can add what should and shouldn’t be included
 o	Key list of primary goals and secondary goals for further development
@@ -47,8 +47,95 @@ o	Each member has a list of questions regarding product owner wants, recommendat
 ## Date of Next Meeting
 -	Friday product owner meeting (Friday 27/02/26)
 
+# Minutes 03/03/2026
+Group – 27: Healthy Eating
+Date: 03/03/2026
+Location: Teams Call
+## Purpose
+-	Finalise features and scope 
+-	Discuss database design 
+-	Discuss wireframes 
+## Attendance
+Ben Morgan, Bakarina Kebe, Alex Blake, David Huang, Yuanqing Gao
+## Issues covered
+-	Everyone happy with python
+-	Wireframes In progress – html
+-	Professional – Client interaction: 1 interface for client, 1 for professional
+o	Change interface after logging in – register as either professional login	
+## Decisions Made
+-	Use python w/ Flask
+-	Add professional dashboard to wireframe
+-	Add analytics tab to wireframe 
+## Responsibilities
+-	David – Wireframes
+-	Everyone – Features missing from wireframe 
+-	Ben - Database
+## Updates from previous
+-	Wireframes almost complete
+-	Happy with Features
+## Unresolved Issue
+-	Professional Interface
+-	Analytics – compare intake to nutritional guidelines (over week, month, 6 month)
+o	Separate tab
+-	Colour Scheme
+## Date of next Meeting
+-	2:00 Saturday 05/03/26 Teams
 
-[Minutes-25-02-26.docx](https://github.com/user-attachments/files/26112502/Minutes-25-02-26.docx)
-[Minutes-03-03-26.docx](https://github.com/user-attachments/files/26112483/Minutes-03-03-26.docx)
+# Minutes 07/03/2026
+
+# Minutes 10/03/2026
+Group – 27: Healthy Eating
+Date: 10/03/26 @ 17:10
+Location: Bragg
+## Purpose
+-	Share Database Design
+-	Create Flask Project Structure
+-	Sprint 
+## Attendance
+Ben Morgan, Bakarina Kebe, Alex Blake, David Huang
+## Issues Covered
+-	Setting up flask
+-	Sprint Definitions
+## Decisions Made
+-	Defined sprints 1-5 aiming to complete them by Wednesday 18/03/26
+-	Html created from wireframes
+## Responsibilities
+-	Set up database in flask – Ben
+-	HTML front end files – David
+-	Add sprints to backlog - Alex
+## Updates from Previous
+-	Database Design Complete 
+-	Wireframes complete
+## Unresolved Issues
+-	Further sprints
+## Date of Next Meeting
+-	Thursday 19/03/26
+
+# Minutes 19/03/2026
+Group – 27: Healthy Eating
+Date: 19/03/2026
+Location: Bragg
+## Purpose
+-	Decide who works on which sprints
+## Attendance
+Ben Morgan, Bakarina Kebe, David Huang 
+## Issues covered
+-	Html not working with flask: solution break down index html into base and feature pages
+## Decisions Made
+-	Who is responsible for each sprint
+## Responsibilities
+-	David – Sprint 05 (Edit & Delete meal) 
+-	Bakarina – Sprint 01&02 (User & Professional Login)
+-	Ben – Sprint 03 (Log a meal and view it)
+## Updates from previous
+-	Basic database features working (basic CRUD for first 5 sprints)
+-	Html templates for login created
+## Unresolved Issue
+-	Alex and May Sprint allocation
+## Date of next Meeting
+-	Monday 23/03/26 5:00
+
+
+
 [Minutes-07-03-26.docx](https://github.com/user-attachments/files/26112496/Minutes-07-03-26.docx)
-[Minutes-10-03-26.docx](https://github.com/user-attachments/files/26112538/Minutes-10-03-26.docx)
+
