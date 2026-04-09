@@ -1,4 +1,123 @@
 Here we will document our user testing, this comes from the HCI part of the course where we learnt how to form tests based on job stories and ask participants to complete them and provide notes and feedback.
 
-## Initial User Testing for Sprint-03 User can Log a meal and View it
-[Sprint-03-Tests.docx](https://github.com/user-attachments/files/26166908/Sprint-03-Tests.docx)
+# User Test Consent Script
+## Introduction:
+"Thank you for participating in my development testing. It will take about 10-15 minutes. I'm testing my meal logging interface, not you. Please attempt the tasks however you see fit, there are no right or wrong answers."
+## Action:
+“I will ask you to complete 4 tasks in relation to the meal logging app (e.g. log. a meal). I will note how long it takes you to complete each task and write down any observations I have or comments you have.”
+“No recording will be made.”
+## Data:
+- “All data will be stored on a local public git repository on my laptop.”
+- “Only myself, my team, and module teaching staff with see the data.”
+- “Data will be stored until the end of Semester 2 (Jul 2026).”
+
+## Rights:
+( Wait for verbal confirmation for each point to ensure participant understands)
+- “Your participation is voluntary and you have the right stop at any time without giving a reason.”
+-  “Have I explained the purpose clearly?”
+-  “Your data will be anonymous. I'll use a code (like P1) instead of your name.”
+- “I may take screenshots and notes. I'll remove any identifying information.”
+- “Do you consent to participate?”
+
+## Opt-Out Process:
+If you change your mind about the evaluation, you can opt out at any time.
+-	Email me at mkcm7139@leeds.ac.uk
+-	Include the date of participation and pseudonym (if remembered)
+-	I will delete all notes related to your session
+-	I will confirm deletion via email
+
+## Record consent time: [e.g. "P1: 30/11/25"]
+(recorded in participant consent table below)
+Participant Consent
+Participant Number	Read consent script to the participant?	Date and time that consent was given:
+P1	YES	20/03/2026 10:10
+P2	YES	20/03/2026 10:33
+P3	YES	20/03/2026 10:46
+ Limitations:
+- Small sample
+
+# Sprint-03: Log Meal Tests
+## Task 1
+Scenario: “You have just had breakfast, ‘50g Brown Bread, 25g Peanut Butter, 15g Honey’, and you want to log it in your meal diary
+### Actions
+-	Use the interface to enter the correct quantities and items to you meal
+-	Log the meal entry
+### Success Criteria
+-	User should see confirmation message at the top
+-	User should see the entry in their food diary
+Target Time: <30 seconds
+Linked to: US-01
+## Task 2
+Scenario: “Your nutritionist suspects you are eating too much beef, in your meeting with him you are asked to search your food diary for the last time you ate beef’
+### Actions
+-	Use the filters and/or search function in the diary
+-	Read out the latest date that beef was consumed on
+### Success Criteria
+-	User should only see entries containing items with beef
+-	User should see 3 entries
+-	User should see most recent entry of 20/03/2026
+Target Time: 15-25 seconds
+Linked to: US-07
+ 
+## Task 3
+Scenario: “Your nutritionist is asking about the meals you ate the other day, 20/03/2026, you need to give him an insight into each meal you ate that day”
+### Action:
+-	Use the date filter to show only meals recorded ‘20/03/2026’
+-	Click into each meal and share the macro breakdown of each with your nutritionist
+### Success Criteria:
+-	Sees 3 meals from 20/03/2006
+-	Clicks on each
+-	Describes macros for each meal
+Target Time: 1-2 Minutes
+Linked To: US-07
+
+## Task 4
+Scenario: “You are in a rush and have just eaten lunch, 100g bagel, 50g smoked salmon, 50g cucumber, you need to quickly log it on from home screen”
+### Action:
+-	User clicks ‘Log Meal’
+-	Enters details for the meal
+-	Saves the meal to diary
+### Success Criteria:
+-	User sees confirmation message
+-	User sees entry in diary
+Target Time: <30 seconds
+Linked To: US-10
+  
+## Participant 1
+Details of Participant:
+How did this user access the webapp?
+Keyboard & Mouse
+Notes:
+On Task 3 whenever they clicked on the meal and then back to diary it reset the filter, ‘I found it very frustrating when I had to re-enter the date filter every time’
+Ordering of foods when searching was very confusing, ‘I struggled to find the food I wanted when they popped up in weird orders’
+Timing & Confidence:
+Task 1: 27.42s, 4/5
+Task 2: 11.21s 5/5
+Task 3: 1:26.85s, 2/5
+Task 4: 22.93s 4/5
+ 
+## Participant 2
+Details of Participant
+Notes
+Bread measured by gram was weird usually by slice, ‘bread, brown was required but didn’t show up when I typed brown bread’
+-	Slices vary so difficult to normalise
+-	Barcode scanner or similar database that myfitnesspal uses
+Honey cereals came up before honey – it should be top , alphabetical over relevance
+Instead of pressing add button could make it so I could press enter or space
+Task 2 – Easy to find and use, no enter which I liked but didn’t understand date bar
+Task 3 – Calendar drop down instead of date typing (scroll through days and dates) remember date, typing was confusing, ‘better if I could click the whole card rather than the whole thing’, ‘I like the colours and information was clear on meal macros’, ‘no decimals for calories’ – pizza name was confusing said retail afterwards
+Task 4 – Food search is confusing, button is easy to log with button at the bottom of search bar, be able to change units litres for liquids, pounds and ounces for international audience
+Different units for height, weight, grams etc.
+Timings and confidence 
+Task 1: 1:00.18, 4/5
+ Task 2: 5.87, 5/5
+Task 3: 1:27.67 2/5
+Task 4: 42.91 3/5
+
+Tasks	Target Time	Mean Time	Range of Times	Target - Mean
+Task 1	30	43.80	32.76	-13.80
+Task 2	15	8.54	5.34	6.46
+Task 3	1:15	1:27.26	0.82	-12.26
+Task 4	30	32.92	19.98	-2.92
+	
+
