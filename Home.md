@@ -7,3 +7,4 @@
 - [User Stories](User-Stories)
 - [Design & Planning](Design-and-Planning)
 - [Database Diagram](Database-Diagram)
+- [Development Guidelines](Development-Guidelines)
