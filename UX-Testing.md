@@ -114,10 +114,11 @@ Different units for height, weight, grams etc.
 - Task 3: 1:27.67 2/5
 - Task 4: 42.91 3/5
 
-Tasks	Target Time	Mean Time	Range of Times	Target - Mean
-Task 1	30	43.80	32.76	-13.80
-Task 2	15	8.54	5.34	6.46
-Task 3	1:15	1:27.26	0.82	-12.26
-Task 4	30	32.92	19.98	-2.92
+|Tasks|	Target Time	|Mean Time	|Range of Times	|Target - Mean|
+|------|:----------:|:-----------:|:--------:|:--------:|
+|Task 1| 30     |43.80  |32.76	|-13.80|
+|Task 2	|15	|8.54	|5.34	|6.46|
+|Task 3	|1:15	|1:27.26|0.82	|-12.26|
+|Task 4	|30	|32.92	|19.98	|-2.92|
 	
 
