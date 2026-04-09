@@ -9,14 +9,14 @@ In our meetings we have discussed topics such as,
 Group – 27: Healthy Eating
 Date: 25/02/2026 @ 16:30
 Location: Online Teams Call
-Purpose
+## Purpose
 -	Review Personas, User Stories, & Acceptance
 -	Share Scope Document
 -	Prepare for Product Owner Meeting
 -	Implementation Plan
-Attendance
-Ben Morgan, Bakarina Kebe, Alex Blake, David Huang
-Issues Covered
+## Attendance
+- Ben Morgan, Bakarina Kebe, Alex Blake, David Huang
+## Issues Covered
 -	Personas, User Stories & Acceptance – Describe what app should be doing, main goals, pain points to remove
 o	User registration, food diary, nutritional feedback
 o	Professionals communication with clients
@@ -32,19 +32,19 @@ o	Key list of primary goals and secondary goals for further development
 o	Defined in scope document – 3-5 essential goals for the app
 -	Team will prepare questions for product owner meeting on Friday
 o	Each member has a list of questions regarding product owner wants, recommendations for tools, etc.
-Responsibilities
+## Responsibilities
 -	Everyone – Determine core requirements
 -	Everyone – Determine extra requirements
 -	Everyone – Share scope and add thoughts
 -	Everyone – Prepare questions for Friday
-Updates from Previous
+## Updates from Previous
 -	Personas
 -	User Stories
 -	Acceptance Criteria
-Unresolved Issues
+## Unresolved Issues
 -	Python vs Kotlin decision pending
 -	Wireframes and programming languages (after Friday)
-Date of Next Meeting
+## Date of Next Meeting
 -	Friday product owner meeting (Friday 27/02/26)
 
 
