@@ -1,3 +1,4 @@
+# Meeting Notes
 Here you can find our meeting minutes for every formal meeting we have had.
 In our meetings we have discussed topics such as,
 - Requirements
@@ -47,6 +48,41 @@ o	Each member has a list of questions regarding product owner wants, recommendat
 ## Date of Next Meeting
 -	Friday product owner meeting (Friday 27/02/26)
 
+# Product Owner Meeting 27/02/2026
+Group - 27: Healthy Eating
+Date: 27/02/2026
+Location: Bragg
+## Purpose
+- Meet with Product Owner
+- Share Personas
+- Understand Essential Features
+- Ask Questions
+- Decide on Frameworks
+## Attendance
+Ben Morgam, Bakarina Kebe, Alex Blake, David Huang
+## Issues Covered
+- Framework
+- Professional Verification
+- Nutritional Analysis & Visualisation
+- Chat between professional & client
+- Weigh up features against personas
+- Accessible UI
+- Persona Follow Through
+## Decisions Made
+- Python with Flask was suggested by product owner, using SQLAlchemy & Jinja
+- App does not require complex professional verification (out of scope), manual verification is sufficient
+- Post-MVP to create an algorithm for analysis, MVP to include visualisation and basic scoring
+## Responsibilities
+- Review Scope document against personas - Everyone
+- Track feature-persona links - Everyone
+## Updates from previous
+- Wireframes delayed, waiting for scope
+## Unresolved Issues
+- Wireframes not yet finalised
+## Date of next Meeting
+- 03/03/2026
+
+
 # Minutes 03/03/2026
 Group – 27: Healthy Eating
 Date: 03/03/2026
@@ -63,7 +99,6 @@ Ben Morgan, Bakarina Kebe, Alex Blake, David Huang, Yuanqing Gao
 -	Professional – Client interaction: 1 interface for client, 1 for professional
 o	Change interface after logging in – register as either professional login	
 ## Decisions Made
--	Use python w/ Flask
 -	Add professional dashboard to wireframe
 -	Add analytics tab to wireframe 
 ## Responsibilities
@@ -79,7 +114,7 @@ o	Change interface after logging in – register as either professional login
 o	Separate tab
 -	Colour Scheme
 ## Date of next Meeting
--	2:00 Saturday 05/03/26 Teams
+-	2:00 07/03/26 Teams
 
 # Minutes 07/03/2026
 Group – 27: Healthy Eating
@@ -99,7 +134,7 @@ o	Weekly overview added
 -	Use python/Flask w/ SQLite3
 ## Responsibilities
 -	Finish database diagram: Ben
--	Set up flask project (with flask & SQLite3): ___
+-	Set up flask project (with flask & SQLite3): Ben
 ## Updates from previous
 -	Wireframe updated
 -	First 2 sprint objectives added kanban
