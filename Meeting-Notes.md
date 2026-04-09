@@ -82,6 +82,34 @@ o	Separate tab
 -	2:00 Saturday 05/03/26 Teams
 
 # Minutes 07/03/2026
+Group – 27: Healthy Eating
+Date: 07/03/2026
+Location: Teams Call
+## Purpose
+-	Discuss final wireframes
+-	Discuss Database
+-	Discuss Sprints
+Attendance
+Ben Morgan, Bakarina Kebe, Alex Blake, David Huang, Yuanqing Gao
+## Issues covered
+-	Updates wireframes
+o	Professional dashboard added
+o	Weekly overview added
+## Decisions Made
+-	Use python/Flask w/ SQLite3
+## Responsibilities
+-	Finish database diagram: Ben
+-	Set up flask project (with flask & SQLite3): ___
+## Updates from previous
+-	Wireframe updated
+-	First 2 sprint objectives added kanban
+-	User stories w/ acceptance added to kanban
+## Unresolved Issue
+-	Database
+-	Flask webapp
+-	Message: Professional - Client
+## Date of next Meeting
+-	10/03/26 – 17:00 Bragg
 
 # Minutes 10/03/2026
 Group – 27: Healthy Eating
@@ -134,8 +162,4 @@ Ben Morgan, Bakarina Kebe, David Huang
 -	Alex and May Sprint allocation
 ## Date of next Meeting
 -	Monday 23/03/26 5:00
-
-
-
-[Minutes-07-03-26.docx](https://github.com/user-attachments/files/26112496/Minutes-07-03-26.docx)
 
