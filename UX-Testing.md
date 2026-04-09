@@ -84,35 +84,35 @@ Target Time: <30 seconds
 Linked To: US-10
   
 ## Participant 1
-Details of Participant:
-How did this user access the webapp?
-Keyboard & Mouse
-Notes:
-On Task 3 whenever they clicked on the meal and then back to diary it reset the filter, ‘I found it very frustrating when I had to re-enter the date filter every time’
-Ordering of foods when searching was very confusing, ‘I struggled to find the food I wanted when they popped up in weird orders’
-Timing & Confidence:
-Task 1: 27.42s, 4/5
-Task 2: 11.21s 5/5
-Task 3: 1:26.85s, 2/5
-Task 4: 22.93s 4/5
+### Details of Participant:
+User used keyboard and mouse to access the app
+### Notes:
+- On Task 3 whenever they clicked on the meal and then back to diary it reset the filter, ‘I found it very frustrating when I had to re-enter the date filter every time’
+- Ordering of foods when searching was very confusing, ‘I struggled to find the food I wanted when they popped up in weird orders’
+### Timing & Confidence:
+- Task 1: 27.42s, 4/5
+- Task 2: 11.21s 5/5
+- Task 3: 1:26.85s, 2/5
+- Task 4: 22.93s 4/5
  
 ## Participant 2
-Details of Participant
-Notes
+### Details of Participant
+User used keyboard and mouse to access the app
+### Notes
 Bread measured by gram was weird usually by slice, ‘bread, brown was required but didn’t show up when I typed brown bread’
 -	Slices vary so difficult to normalise
 -	Barcode scanner or similar database that myfitnesspal uses
-Honey cereals came up before honey – it should be top , alphabetical over relevance
-Instead of pressing add button could make it so I could press enter or space
-Task 2 – Easy to find and use, no enter which I liked but didn’t understand date bar
-Task 3 – Calendar drop down instead of date typing (scroll through days and dates) remember date, typing was confusing, ‘better if I could click the whole card rather than the whole thing’, ‘I like the colours and information was clear on meal macros’, ‘no decimals for calories’ – pizza name was confusing said retail afterwards
-Task 4 – Food search is confusing, button is easy to log with button at the bottom of search bar, be able to change units litres for liquids, pounds and ounces for international audience
+- when I typed 'honey' Honey cereals came up before honey – it should be top , alphabetical over relevance
+- Instead of pressing add button could make it so I could press enter or space
+- Task 2 – Easy to find and use, no enter which I liked but didn’t understand date bar
+- Task 3 – Calendar drop down instead of date typing (scroll through days and dates) remember date, typing was confusing, ‘better if I could click the whole card rather than the whole thing’, ‘I like the colours and information was clear on meal macros’, ‘no decimals for calories’ – pizza name was confusing said retail afterwards
+- Task 4 – Food search is confusing, button is easy to log with button at the bottom of search bar, be able to change units litres for liquids, pounds and ounces for international audience
 Different units for height, weight, grams etc.
-Timings and confidence 
-Task 1: 1:00.18, 4/5
- Task 2: 5.87, 5/5
-Task 3: 1:27.67 2/5
-Task 4: 42.91 3/5
+### Timings and confidence 
+- Task 1: 1:00.18, 4/5
+- Task 2: 5.87, 5/5
+- Task 3: 1:27.67 2/5
+- Task 4: 42.91 3/5
 
 Tasks	Target Time	Mean Time	Range of Times	Target - Mean
 Task 1	30	43.80	32.76	-13.80
