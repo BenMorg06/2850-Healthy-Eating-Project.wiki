@@ -14,3 +14,6 @@ Subscribers have a food diary where they can enter, edit and delete |   | Chat 
   |   | Alerts when a user is lacking something e.g. carbs |  
 
 ## Wireframes
+<img width="1275" height="1674" alt="Note 26 Apr 2026_page-0001" src="https://github.com/user-attachments/assets/1c98149d-1bf8-4a2d-918d-a0a757d0f905" />
+<img width="1275" height="1674" alt="Note 26 Apr 2026_page-0002" src="https://github.com/user-attachments/assets/b27af905-212d-4d24-9921-c5c09bfd18e9" />
+
