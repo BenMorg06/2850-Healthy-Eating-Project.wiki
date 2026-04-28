@@ -329,10 +329,10 @@ Items can be checked off
 
 ## Jordan
 
-US‑20: Trainer Visibility
+### US‑20: Trainer Visibility
 As a personal trainer
 I want to track client dietary progress
-Acceptance Criteria
+### Acceptance Criteria
 
 Given my client updates their diary
 When I log in
@@ -344,40 +344,40 @@ I can leave feedback
 
 
 
-US‑21: Age‑Specific Nutrition Advice
+### US‑21: Age‑Specific Nutrition Advice
 As an older user
 I want personalised nutrition advice
-Acceptance Criteria
+### Acceptance Criteria
 
 Given I enter my personal details
 When I view the advice page
 Then relevant guidance is shown clearly and quickly
 
 
-US‑22: Simple Cooking Recipes
+### US‑22: Simple Cooking Recipes
 As someone who lacks cooking confidence
 I want curated recipes
-Acceptance Criteria
+### Acceptance Criteria
 
 Given I need low‑carb dinner recipes
 When I search
 Then relevant recipes appear first
 
 
-US‑23: Encouragement & Feedback
+### US‑23: Encouragement & Feedback
 As someone with low self‑esteem
 I want encouragement
-Acceptance Criteria
+### Acceptance Criteria
 
 Given excessive food intake is logged
 Then clear, constructive feedback is provided
 
 
 ## Olivia
-US‑24: Recipe Library for Home Cooks
+### US‑24: Recipe Library for Home Cooks
 As a home cook
 I want nutritious recipes
-Acceptance Criteria
+### Acceptance Criteria
 
 Given I am on the recipe page
 When I browse
@@ -389,20 +389,20 @@ Full instructions and ingredients are viewable
 
 
 
-US‑25: Favourite Recipes
+### US‑25: Favourite Recipes
 As a home cook
 I want to save favourite recipes
-Acceptance Criteria
+### Acceptance Criteria
 
 Given I am viewing a recipe
 When I select “Favourite Recipe”
 Then it appears in my favourites list
 
 
-US‑26: Custom Recipes
+### US‑26: Custom Recipes
 As a home cook
 I want to add my own recipes
-Acceptance Criteria
+### Acceptance Criteria
 
 Given I select “Add Recipe”
 When I enter ingredients and servings
@@ -414,10 +414,10 @@ The recipe is saved
 
 
 
-US‑27: Recipe Reviews
+### US‑27: Recipe Reviews
 As a home cook
 I want to rate and comment on recipes
-Acceptance Criteria
+### Acceptance Criteria
 
 Given I am viewing a recipe
 When I submit a rating and comment
