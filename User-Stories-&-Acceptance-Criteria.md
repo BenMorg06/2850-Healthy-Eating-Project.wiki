@@ -6,11 +6,12 @@ The Acceptance Criteria will be used to form the tests for each sprint, e.g. if 
 
 ## Stephen
 
-US‑01: Quick Meal Logging
+### US‑01: Quick Meal Logging
 As a busy professional
 I want to log meals in under 30 seconds
 So that I can keep tracking my diet even on hectic days
-Acceptance Criteria
+
+### Acceptance Criteria
 
 Given the user is on the meal logging screen
 When the user logs a meal
@@ -24,11 +25,11 @@ The meal appears immediately in the food diary
 
 
 
-US‑02: Meal Logging Notifications
+### US‑02: Meal Logging Notifications
 As a busy professional
 I want notifications reminding me to log my meals
 So that I don’t forget to log them
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user has enabled meal notifications
 When it reaches the scheduled time
@@ -40,11 +41,11 @@ Tapping the notification opens the meal logging screen
 
 
 
-US‑03: Save Frequent Meals
+### US‑03: Save Frequent Meals
 As someone with limited time
 I want to save frequent meal presets
 So that I can log regular meals faster
-Acceptance Criteria
+### Acceptance Criteria
 
 
 Given the user has logged a meal
@@ -71,11 +72,11 @@ The meal appears in the food diary
 
 
 
-US‑04: Nutritionist Sync
+### US‑04: Nutritionist Sync
 As someone with a nutritionist
 I want my food diary to sync automatically
 So that I don’t need to manually share updates
-Acceptance Criteria
+### Acceptance Criteria
 
 
 Given the user has linked their nutritionist
@@ -97,11 +98,11 @@ Then the meal syncs once the device is back online
 
 
 
-US‑05: Weekly Summary
+### US‑05: Weekly Summary
 As someone who forgets to review progress
 I want an automatic weekly summary
 So that I can understand my patterns and improve
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user has logged meals for at least one week
 When the week ends
@@ -121,11 +122,11 @@ Macro balance
 
 
 
-US‑06: Nutritionist Meal Comments
+### US‑06: Nutritionist Meal Comments
 As someone working with a nutritionist
 I want them to comment directly on my meals
 So that I can learn and improve daily
-Acceptance Criteria
+### Acceptance Criteria
 
 
 Given the user is linked to a nutritionist
@@ -151,11 +152,11 @@ A notification is sent to the user
 
 
 
-US‑07: Search Food Diary
+### US‑07: Search Food Diary
 As someone who tracks meals regularly
 I want to search and browse my diary
 So that I can easily find past meals
-Acceptance Criteria
+### Acceptance Criteria
 
 
 Given the user is on the food diary page
@@ -177,11 +178,11 @@ Then full meal details are displayed
 
 
 
-US‑08: Trend Charts
+### US‑08: Trend Charts
 As someone trying to improve diet quality
 I want weekly and monthly trend charts
 So that I can see progress over time
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user has logged at least 5 meals
 When they open the Trends page
@@ -194,11 +195,11 @@ Meal frequency
 
 
 
-US‑09: Nutrition Score
+### US‑09: Nutrition Score
 As someone who wants simple guidance
 I want a nutrition score
 So that I know how well I’m doing
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user has logged meals for a full week
 When the weekly score loads
@@ -207,11 +208,11 @@ Then a score from 0–100 is displayed based on nutritional guidelines
 
 ## Jessie
 
-US‑10: Fast Food Logging
+### US‑10: Fast Food Logging
 As a busy content creator
 I want to quickly log food
 So that I don’t interrupt my workflow
-Acceptance Criteria
+### Acceptance Criteria
 
 Given I am on the home screen
 When I choose “Log food”
@@ -224,62 +225,62 @@ Entries can be edited and deleted
 
 
 
-US‑11: Common Food Search
+### US‑11: Common Food Search
 As someone who eats out often
 I want common foods to be searchable
 So that I don’t manually enter nutrition details
-Acceptance Criteria
+### Acceptance Criteria
 
 Given a food name is entered
 When search is used
 Then a list of matching common foods appears
 
 
-US‑12: Indulgent Days
+### US‑12: Indulgent Days
 As a content creator
 I want indulgent days accounted for
 So that my diet remains realistic
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user logs a filming‑day meal
 When it is tagged as “Special”
 Then a “remedy” suggestion may be generated the next day
 
 
-US‑13: Lightweight Guidance
+### US‑13: Lightweight Guidance
 As someone who dislikes strict dieting
 I want gentle guidance
 So that healthy eating feels manageable
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user consistently consumes too few calories
 Then a reminder is shown explaining risks of rapid weight loss
 
 
-US‑14: Custom Food Entries
+### US‑14: Custom Food Entries
 As an international user
 I want to log culturally specific foods
 Acceptance Criteria
 
-Given a food search has no results
+### Given a food search has no results
 When this occurs
 Then the user can add a custom food entry
 
 
-US‑15: Macro Alerts
+### US‑15: Macro Alerts
 As someone who wants balance
 I want gentle macro alerts
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user has logged meals for 3+ days
 When macro balance trends high or low
 Then a non‑judgmental alert is sent
 
 
-US‑16: Recipe Library
+### US‑16: Recipe Library
 As a user who needs inspiration
 I want access to recipes
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the Recipe Library is opened
 When viewing the list
@@ -291,30 +292,30 @@ Selecting one shows ingredients and instructions
 
 
 
-US‑17: Favourite Recipes
+### US‑17: Favourite Recipes
 As someone who repeats meals
 I want to favourite recipes
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user is on the meal screen
 When “Favourite” is tapped
 Then the recipe appears in favourites
 
 
-US‑18: Meal Planning
+### US‑18: Meal Planning
 As someone who wants to be organised
 I want to plan meals weekly
-Acceptance Criteria
+### Acceptance Criteria
 
 Given the user is in the Planner
 When meals are added to the plan
 Then planned meals can be logged with one tap
 
 
-US‑19: Grocery Lists
+### US‑19: Grocery Lists
 As someone who wants efficient shopping
 I want a grocery list from my meal plan
-Acceptance Criteria
+### Acceptance Criteria
 
 Given a weekly plan exists
 When a grocery list is generated
