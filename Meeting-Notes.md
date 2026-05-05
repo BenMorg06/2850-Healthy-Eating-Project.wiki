@@ -7,9 +7,9 @@ In our meetings we have discussed topics such as,
 - Designs
 
 # Minutes 25/02/2026
-Group – 27: Healthy Eating
-Date: 25/02/2026 @ 16:30
-Location: Microsoft Teams call
+* Group – 27: Healthy Eating
+* Date: 25/02/2026 @ 16:30
+* Location: Microsoft Teams call
 ## Purpose
 -	Review Personas, User Stories, & Acceptance
 -	Share Scope Document
@@ -49,9 +49,9 @@ o	Each member has a list of questions regarding product owner wants, recommendat
 -	Friday product owner meeting (Friday 27/02/2026)
 
 # Product Owner Meeting 27/02/2026
-Group - 27: Healthy Eating
-Date: 27/02/2026
-Location: Bragg Study Zone
+* Group - 27: Healthy Eating
+* Date: 27/02/2026
+* Location: Bragg Study Zone
 ## Purpose
 - Meet with Product Owner
 - Share Personas
@@ -84,9 +84,9 @@ Ben Morgan, Bakarina Kebe, Alex Blake, David Huang
 
 
 # Minutes 03/03/2026
-Group – 27: Healthy Eating
-Date: 03/03/2026
-Location: Microsoft Teams Call
+* Group – 27: Healthy Eating
+* Date: 03/03/2026
+* Location: Microsoft Teams Call
 ## Purpose
 -	Finalise features and scope 
 -	Discuss database design 
@@ -117,9 +117,9 @@ o	Separate tab
 -	Saturday 07/03/2026 
 
 # Minutes 07/03/2026
-Group – 27: Healthy Eating
-Date: 07/03/2026 @ 14:00
-Location: Microsoft Teams Call
+* Group – 27: Healthy Eating
+* Date: 07/03/2026 @ 14:00
+* Location: Microsoft Teams Call
 ## Purpose
 -	Discuss final wireframes
 -	Discuss database
@@ -147,9 +147,9 @@ o	Weekly overview added
 -	Tuesday 10/03/2026
 
 # Minutes 10/03/2026
-Group – 27: Healthy Eating
-Date: 10/03/26 @ 17:10
-Location: Bragg Study Zone
+* Group – 27: Healthy Eating
+* Date: 10/03/26 @ 17:10
+* Location: Bragg Study Zone
 ## Purpose
 -	Share database design
 -	Create Flask project structure
@@ -175,9 +175,9 @@ Ben Morgan, Bakarina Kebe, Alex Blake, David Huang
 -	Thursday 19/03/2026
 
 # Minutes 19/03/2026
-Group – 27: Healthy Eating
-Date: 19/03/2026
-Location: Bragg Study Zone
+* Group – 27: Healthy Eating
+* Date: 19/03/2026
+* Location: Bragg Study Zone
 ## Purpose
 -	Decide who works on which sprints
 ## Attendance
@@ -199,9 +199,9 @@ Ben Morgan, Bakarina Kebe, David Huang
 -	Monday 23/03/26 17:00
 
 # Minutes 23/03/2026
-Group – 27: Healthy Eating
-Date: 23/03/2026 @ 17:00
-Location: Bragg Study Zone
+* Group – 27: Healthy Eating
+* Date: 23/03/2026 @ 17:00
+* Location: Bragg Study Zone
 ## Purpose
 -	Allocating sprints to implement the remaining features
 ## Attendance
@@ -225,9 +225,9 @@ Ben Morgan, Bakarina Kebe, David Huang, Alex Blake
 -	Tuesday 28/04/26 5:00
 
 # Minutes 28/04/2026
-Group – 27: Healthy Eating
-Date: 28/04/2026 @ 17:10
-Location: Bragg Study Zone
+* Group – 27: Healthy Eating
+* Date: 28/04/2026 @ 17:10
+* Location: Bragg Study Zone
 ## Purpose
 -	Finishing off essential features and adding in additional ones
 ## Attendance
@@ -247,4 +247,33 @@ Ben Morgan, Bakarina Kebe, May Gao, Alex Blake
 -	May and David responsibility allocation
 -	Poster creation for demonstration
 ## Date of next Meeting
--	Friday 01/05/2026
+-	Monday 04/05/2026
+
+# Minutes 04/05/2026
+* Group – 27: Healthy Eating
+* Date: 04/05/2026 @ 19:00
+* Location: Microsoft Teams
+## Purpose
+-	Preparation for demonstration and repository submission
+## Attendance
+Ben Morgan, Bakarina Kebe, May Gao, Alex Blake, David Huang
+## Issues covered
+-	Roles during demonstration
+-	Poster creation
+-	Final touches on repository
+## Decisions Made
+-	Group will meet in person on Wednesday to submit the repository together
+-	Three people will prepare for the demonstration while others put final touches on repository
+-	Depending on working pace, poster will submitted after repository (Thursday or Friday)
+## Responsibilities
+-	May and David - Creating the poster for the demonstration
+-	Bakarina - Make a plan for the demonstration
+-	Alex - Make a pull request for metrics feature to the implementation branch when ready
+## Updates from previous
+-	Metrics feature completed
+-	May and David responsibility allocation
+## Unresolved Issue
+-	Plan and roles for demonstration
+-	Agreed time for poster submission
+## Date of next Meeting
+-	Wednesday 06/05/2026
