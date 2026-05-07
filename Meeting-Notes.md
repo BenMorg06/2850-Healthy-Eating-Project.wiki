@@ -269,6 +269,7 @@ Ben Morgan, Bakarina Kebe, May Gao, Alex Blake, David Huang
 -	May and David - Creating the poster for the demonstration
 -	Bakarina - Make a plan for the demonstration
 -	Alex - Make a pull request for metrics feature to the implementation branch when ready
+-	Ben - Fix linter issues
 ## Updates from previous
 -	Metrics feature completed
 -	May and David responsibility allocation
@@ -277,3 +278,28 @@ Ben Morgan, Bakarina Kebe, May Gao, Alex Blake, David Huang
 -	Agreed time for poster submission
 ## Date of next Meeting
 -	Wednesday 06/05/2026
+
+# Minutes 06/05/2026
+* Group – 27: Healthy Eating
+* Date: 06/05/2026 @ 15:00
+* Location: Bragg Study Zone
+## Purpose
+-	Preparation for demonstration and repository submission
+## Attendance
+Ben Morgan, Bakarina Kebe, May Gao, Alex Blake, David Huang
+## Issues covered
+-	Demonstration roles
+-	Anything we're missing from the repository
+## Decisions Made
+-	Demonstration plan has been mutually agreed upon by all members
+-	May and David should continue working on the poster
+-	WCAG checks should be made
+## Responsibilities
+-	May and David - Finishing poster for demonstration
+-	Ben - WCAG checks
+## Updates from previous
+-	Plan and roles for demonstration
+## Unresolved Issue
+-	Poster and repository submission time
+## Date of next Meeting
+-	Friday 08/05/2026
