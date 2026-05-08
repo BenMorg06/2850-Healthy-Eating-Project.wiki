@@ -32,7 +32,6 @@ Participant Consent
 Participant Number	Read consent script to the participant?	Date and time that consent was given:
 P1	YES	20/03/2026 10:10
 P2	YES	20/03/2026 10:33
-P3	YES	20/03/2026 10:46
  Limitations:
 - Small sample
 
@@ -128,3 +127,69 @@ Different units for height, weight, grams etc.
 3. Date drop down instead of typing date is available when calendar icon is clicked as suggested by P2 Task 3
 4. Filters remain on even when clicking into meals and back as suggested by P1 Task 3
 
+# MVP UX Testing
+## Consent
+All participants read consent script from top of page
+## Record consent time: [e.g. "P1: 30/11/25"]
+(recorded in participant consent table below)
+Participant Consent
+Participant Number	Read consent script to the participant?	Date and time that consent was given:
+P1	YES	08/05/2026 10:16
+P2	YES	08/05/2026 
+ Limitations:
+- Small sample
+
+## Task 1
+Scenario: "You have just heard of this app and want to register account as a new user and get your nutrition profile"
+### Action:
+- User registers an account
+- User navigates to settings
+- User enters required profile details
+### Success Criteria:
+- User sees confirmation
+Target Time:
+Linked To:
+
+## Task 2
+Scenario" "You have just eaten one of your favourite and most regular meals, it is already in your favourites and you want to log that you have eaten it"
+### Action:
+- User Navigates to favourites page
+- User clicks quick log meal
+### Success Criteria
+- User sees newly logged meal in diary
+Target Time: <30 seconds
+Linked To: US-03
+
+
+## Task 3
+Scenario: "You are a nutritionist starting your day and you want to have a quick check on one of your clients meals from yesterday"
+### Action:
+- User logs in as professional
+- User navigates to professional dashboard
+- User navigates to client diary
+### Success Criteria:
+- User sees client diary entries for the previous day
+Target Time: <1 min
+Linked To:
+
+## Task 4
+Scenario: "You have just had a bad day in terms of your diet and want some reassurance from your nutritionist, message him letting him know"
+### Action:
+- User navigate to messages
+- User writes a message to Lucas
+- User sends message
+### Success Criteria:
+- User sees message appear in conversation
+Target Time: <1 min
+Linked To:
+
+## Task 5
+Scenario: "You joined the app the other day and created an account but now it has logged you out, you want to log in to log a meal"
+### Action:
+- User logs in
+- User logs their most recent meal
+### Success Criteria:
+- User gets confirmation
+- User sees it in diary
+Target Time: <1 min
+Linked To:
