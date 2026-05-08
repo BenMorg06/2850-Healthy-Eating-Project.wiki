@@ -44,8 +44,11 @@ Scenario: “You have just had breakfast, ‘50g Brown Bread, 25g Peanut Butter,
 ### Success Criteria
 -	User should see confirmation message at the top
 -	User should see the entry in their food diary
+
 Target Time: <30 seconds
+
 Linked to: US-01
+
 ## Task 2
 Scenario: “Your nutritionist suspects you are eating too much beef, in your meeting with him you are asked to search your food diary for the last time you ate beef’
 ### Actions
@@ -55,7 +58,9 @@ Scenario: “Your nutritionist suspects you are eating too much beef, in your me
 -	User should only see entries containing items with beef
 -	User should see 3 entries
 -	User should see most recent entry of 20/03/2026
+
 Target Time: 15-25 seconds
+
 Linked to: US-07
  
 ## Task 3
@@ -67,7 +72,9 @@ Scenario: “Your nutritionist is asking about the meals you ate the other day, 
 -	Sees 3 meals from 20/03/2006
 -	Clicks on each
 -	Describes macros for each meal
+
 Target Time: 1-2 Minutes
+
 Linked To: US-07
 
 ## Task 4
@@ -79,7 +86,9 @@ Scenario: “You are in a rush and have just eaten lunch, 100g bagel, 50g smoked
 ### Success Criteria:
 -	User sees confirmation message
 -	User sees entry in diary
+
 Target Time: <30 seconds
+
 Linked To: US-10
   
 ## Participant 1
@@ -147,8 +156,10 @@ Scenario: "You have just heard of this app and want to register account as a new
 - User enters required profile details
 ### Success Criteria:
 - User sees confirmation
-Target Time:
-Linked To:
+
+Target Time: 1-2mins
+
+Linked To: US-09
 
 ## Task 2
 Scenario" "You have just eaten one of your favourite and most regular meals, it is already in your favourites and you want to log that you have eaten it"
@@ -157,20 +168,25 @@ Scenario" "You have just eaten one of your favourite and most regular meals, it 
 - User clicks quick log meal
 ### Success Criteria
 - User sees newly logged meal in diary
+
 Target Time: <30 seconds
+
 Linked To: US-03
 
 
 ## Task 3
-Scenario: "You are a nutritionist starting your day and you want to have a quick check on one of your clients meals from yesterday"
+Scenario: "You are a nutritionist starting your day and you want to comment on one of your clients meals from yesterday"
 ### Action:
 - User logs in as professional
 - User navigates to professional dashboard
 - User navigates to client diary
+- User comments on a meal
 ### Success Criteria:
 - User sees client diary entries for the previous day
+
 Target Time: <1 min
-Linked To:
+
+Linked To: US-04, US-06, US-20
 
 ## Task 4
 Scenario: "You have just had a bad day in terms of your diet and want some reassurance from your nutritionist, message him letting him know"
@@ -180,8 +196,10 @@ Scenario: "You have just had a bad day in terms of your diet and want some reass
 - User sends message
 ### Success Criteria:
 - User sees message appear in conversation
+
 Target Time: <1 min
-Linked To:
+
+Linked To: US-20
 
 ## Task 5
 Scenario: "You joined the app the other day and created an account but now it has logged you out, you want to log in to log a meal"
@@ -191,5 +209,20 @@ Scenario: "You joined the app the other day and created an account but now it ha
 ### Success Criteria:
 - User gets confirmation
 - User sees it in diary
+
 Target Time: <1 min
-Linked To:
+
+Linked To: US-01, US-07
+
+## Participant 1
+### Details of Participant:
+User used keyboard and mouse to access the app
+### Notes:
+- Task 4 when messaging my nutritionist I got confused how to as the button said reply but I was the one who most recently sent a message
+- Task 5 the search food doesn't appear with the exact food I want it right at the top
+### Timing & Confidence:
+- Task 1: 1:01.13, 4/5
+- Task 2: 17.38, 4/5
+- Task 3: 26.25,  3/5
+- Task 4: 46.97, 3/5
+- Task 5: 34.04, 3/5
