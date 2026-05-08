@@ -147,6 +147,7 @@ Participant Consent
 Participant Number	Read consent script to the participant?	Date and time that consent was given:
 P1	YES	08/05/2026 10:16
 P2	YES	08/05/2026 11:24
+P3      YES     08/05/2026 11:41
  Limitations:
 - Small sample
 
@@ -245,4 +246,29 @@ User used keyboard and mouse to access the app
 - Task 4: 19.86 5/5
 - Task 5: 40.92 4/5
 
+## Participant 2
+### Details of Participant:
+User used keyboard and mouse to access the app
+### Notes:
+- Message to complete profile not clear, maybe put in box or notification like (flash) or take straight to it
+- Task 3, Nutritionist can see addresses - shouldn't be the case. Should say food diary rather than view diary
+- Task 4, struggled to see the reply button - couldnt see rest of conversation when writing message
+### Timing & Confidence:
+- Task 1: 1:54.71, 4/5
+- Task 2: 8.65, 5/5
+- Task 3: 1:22.01, 3/5
+- Task 4: 53.09, 4/5
+- Task 5: 1:04.84, 5/5
 
+|Tasks|	Target Time	|Mean Time	|Range of Times	|Target - Mean|
+|-------|:----------:|:-----------:|:--------:|:--------:|
+|Task 1 |1 min 30    | | | |
+|Task 2	|30 seconds  | | | |
+|Task 3	|1 min       | | | |
+|Task 4	|1 min       | | | |
+|Task 5 |1 min       | | | |
+
+# Actions to complete from feedback
+1. Remove client addresses from professional view
+2. Move reply button to bottom of conversation and change to say message
+3. Add leave feedback button to meal cards in professional view (this takes professional to comment page)
