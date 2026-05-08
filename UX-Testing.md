@@ -146,7 +146,7 @@ All participants read consent script from top of page
 Participant Consent
 Participant Number	Read consent script to the participant?	Date and time that consent was given:
 P1	YES	08/05/2026 10:16
-P2	YES	08/05/2026 
+P2	YES	08/05/2026 11:24
  Limitations:
 - Small sample
 
@@ -228,3 +228,21 @@ User used keyboard and mouse to access the app
 - Task 3: 26.25,  3/5
 - Task 4: 46.97, 3/5
 - Task 5: 34.04, 3/5
+
+## Participant 2
+### Details of Participant:
+User used keyboard and mouse to access the app
+### Notes:
+- Task 2, link to favourites on the log meal screen
+- Task 3, 'leave feedback' button on meal cards rather than going into a meal to leave a comment
+- Task 4, Easy and understandable
+- Task 5, email box for login too small, switching units (settings as well height etc.)
+- Search feature has improved since last time, still some issues with rare items
+### Timing & Confidence:
+- Task 1: 1:46.40 4/5
+- Task 2: 15.70 4/5
+- Task 3: 45.29 2/5
+- Task 4: 19.86 5/5
+- Task 5: 40.92 4/5
+
+
