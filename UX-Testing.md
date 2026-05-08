@@ -1,4 +1,6 @@
 Here we will document our user testing, this comes from the HCI part of the course where we learnt how to form tests based on job stories and ask participants to complete them and provide notes and feedback.
+Scenarios have been based on User Stories and links to stories have been noted.
+Success Criteria are based on each User Stories own acceptance criteria.
 
 # User Test Consent Script
 ## Introduction:
