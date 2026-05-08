@@ -262,11 +262,11 @@ User used keyboard and mouse to access the app
 
 |Tasks|	Target Time	|Mean Time	|Range of Times	|Target - Mean|
 |-------|:----------:|:-----------:|:--------:|:--------:|
-|Task 1 |1 min 30    | | | |
-|Task 2	|30 seconds  | | | |
-|Task 3	|1 min       | | | |
-|Task 4	|1 min       | | | |
-|Task 5 |1 min       | | | |
+|Task 1 |1 min 30    |1 min 34.08 seconds |53.58s |-4.08s |
+|Task 2	|30 seconds  |13.91s |8.73s |16.09 |
+|Task 3	|1 min       |51.18s |55.76s | 8.82s|
+|Task 4	|1 min       |39.97s |33.23s |20.03s |
+|Task 5 |1 min       |46.60s |30.80s |13.40s |
 
 # Actions to complete from feedback
 1. Remove client addresses from professional view
