@@ -272,3 +272,6 @@ User used keyboard and mouse to access the app
 1. Remove client addresses from professional view
 2. Move reply button to bottom of conversation and change to say message
 3. Add leave feedback button to meal cards in professional view (this takes professional to comment page)
+
+# Feedback Implemented
+1. Removed client email address from professional view
