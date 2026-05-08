@@ -121,4 +121,10 @@ Different units for height, weight, grams etc.
 |Task 3	|1:15	|1:27.26|0.82	|-12.26|
 |Task 4	|30	|32.92	|19.98	|-2.92|
 	
+# Changes based on feedback
+
+1. Search algorithm has been improved through use of fuzzy search and points based prioritisation (room still for improvement) as suggested by P1 & P2 in Task 1
+2. Decimals in calories has been removed from meal card overview as suggested by P2 in Task 3
+3. Date drop down instead of typing date is available when calendar icon is clicked as suggested by P2 Task 3
+4. Filters remain on even when clicking into meals and back as suggested by P1 Task 3
 
