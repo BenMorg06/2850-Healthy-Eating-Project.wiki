@@ -4,7 +4,7 @@
 
 - [Meeting Notes](Meeting-Notes)
 - [Personas](Personas)
-- [User-Stories-and-Acceptance Criteria](User Stories & Acceptance Criteria)
+- [User Stories & Acceptance Criteria](User-Stories-and-Acceptance-Criteria)
 - [Design & Planning](Design-and-Planning)
 - [Database Diagram](Database-Diagram)
 - [Development Guidelines](Development-Guidelines)
